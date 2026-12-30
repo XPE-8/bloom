@@ -1,13 +1,11 @@
-/* ==========================================================================
-   Bloom 2027 — Clean, Wholesome Design Tokens & 7 Refined Color Themes
-   Typography: Fraunces (warm editorial serif) + Plus Jakarta Sans (clean UI)
-   ========================================================================== */
+/* Typography: Fraunces (warm editorial serif) + Plus Jakarta Sans (clean UI)
+   
 
 :root {
   /* Clean, Warm, Wholesome Typography */
   --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-dot: 'Fraunces', Georgia, serif; /* Replaces jarring pixel font with calm editorial numerals */
+  --font-dot: 'Fraunces', Georgia, serif; 
 
   /* Radii */
   --r-xs: 8px;
