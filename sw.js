@@ -1,7 +1,6 @@
-/* ==========================================================================
-   Bloom 2027 — Offline PWA Service Worker
-   Caches app shell for instant offline launch while staying fresh on Vercel!
-   ========================================================================== */
+//Bloom 2027 — Offline PWA Service Worker
+//Caches app shell for instant offline launch while staying fresh on Vercel!
+   
 const CACHE_NAME = 'bloom-2027-v12';
 const ASSETS = [
   './',
