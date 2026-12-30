@@ -1,6 +1,4 @@
-/* ==========================================================================
-   Bloom 2027 — Base Shell, Glassmorphism, Navigation, Modals & Controls
-   ========================================================================== */
+/*Bloom 2027 — Base Shell, Glassmorphism, Navigation, Modals & Controls */
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -55,7 +53,7 @@ select:focus-visible {
   background: rgba(255, 255, 255, 0.16);
 }
 
-/* Smooth GPU-Isolated Ambient Background (ZERO scroll shaking or blur jitter!) */
+/* fix scroll */
 .ambient-bg {
   position: fixed;
   inset: 0;
